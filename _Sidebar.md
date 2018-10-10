@@ -1,6 +1,0 @@
-# [Statements](statements)
-## [Device statements](device-statements)
-## [Dot statements](dot-statements)
-# [Expressions](expressions)
-## [Functions](functions)
-## [Operators](operators)
